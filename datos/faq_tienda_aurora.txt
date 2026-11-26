@@ -1,0 +1,26 @@
+TIENDA AURORA - PAPELERIA Y REGALOS ONLINE
+Preguntas frecuentes (documento base del asistente)
+
+HORARIOS Y CONTACTO
+Atendemos de lunes a viernes de 9:00 a 18:00 y sabados de 9:00 a 13:00 (hora de Bogota). Domingos y festivos no hay atencion. Correo de soporte: soporte@ejemplo.com.
+
+ENVIOS
+Enviamos a todo Colombia con transportadora. En Bogota la entrega tarda 1 a 2 dias habiles y cuesta $8.000. En el resto del pais tarda 3 a 5 dias habiles y cuesta $14.000. El envio es gratis en compras desde $150.000. Los pedidos confirmados antes de la 1:00 p.m. se despachan el mismo dia habil. Al despachar enviamos al correo del cliente el numero de guia.
+
+FORMAS DE PAGO
+Aceptamos tarjeta de credito y debito, PSE y transferencia bancaria. El pago contraentrega esta disponible solo en Bogota, con un recargo de $5.000. Los pedidos con transferencia se despachan cuando se verifica el pago, en maximo 24 horas habiles.
+
+DEVOLUCIONES Y CAMBIOS
+El cliente tiene 10 dias calendario desde la recepcion para solicitar un cambio o devolucion. El producto debe estar sin uso y en su empaque original. Si el cambio es por gusto, el cliente asume el costo del envio. Si el producto llego defectuoso o equivocado, nosotros asumimos el costo. El reembolso se hace al mismo medio de pago en 5 a 10 dias habiles despues de recibir el producto. Los productos personalizados no tienen devolucion, salvo defecto de fabricacion.
+
+GARANTIA
+Los productos tienen garantia de 30 dias por defectos de fabrica. La garantia no cubre danos por mal uso, golpes o humedad. Para reclamarla, el cliente debe escribir a soporte@ejemplo.com con foto del producto y numero de pedido.
+
+PRODUCTOS PERSONALIZADOS
+Hacemos cuadernos y tazas personalizados. El tiempo de produccion es de 5 dias habiles, mas el tiempo de envio. El pedido minimo es de 1 unidad. Se aprueba el diseno con el cliente por correo antes de producir.
+
+FACTURACION
+Emitimos factura electronica de venta. Para solicitarla con datos fiscales, el cliente debe escribirnos en las 48 horas siguientes a la compra.
+
+SEGUIMIENTO DE PEDIDOS
+El cliente puede consultar el estado de su pedido indicando el numero (formato AUR-1234), escribiendo desde el mismo telefono con el que compro. Al despachar, el cliente recibe la guia por correo y puede seguirla en la pagina de la transportadora. Si el pedido no aparece, una persona del equipo lo revisa.
